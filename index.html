@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>projectpaster.cc - best execution</title>
+    <!-- Подключение шрифта Inter -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Обнуление базовых стилей */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Темный фон и сетка как на оригинале */
+        body {
+            background-color: #0b0b0d;
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+            background-size: 40px 40px;
+            background-position: center center;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Размытое свечение в центре фона */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.03) 0%, rgba(0, 0, 0, 0) 70%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Главный контент по центру */
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Маленький бейдж сверху */
+        .badge {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background-color: rgba(20, 20, 25, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 8px 16px;
+            border-radius: 100px;
+            font-size: 13px;
+            font-weight: 500;
+            margin-bottom: 32px;
+            color: #ffffff;
+            backdrop-filter: blur(8px);
+        }
+
+        .badge svg {
+            color: #a3e635;
+        }
+
+        /* Главный заголовок */
+        h1 {
+            font-size: 56px;
+            font-weight: 600;
+            line-height: 1.2;
+            max-width: 900px;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+        }
+
+        /* Подзаголовок */
+        .subtitle {
+            color: #64748b;
+            font-size: 15px;
+            line-height: 1.6;
+            max-width: 640px;
+            margin-bottom: 40px;
+        }
+
+        /* Контейнер для нижних кнопок */
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+        }
+
+        /* Общие стили для кнопок-ссылок */
+        .btn {
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 100px;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background-color: #a3e635;
+            color: #000000;
+            font-weight: 600;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+
+        .btn-secondary {
+            background-color: rgba(20, 20, 25, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #ffffff;
+            font-weight: 500;
+            backdrop-filter: blur(8px);
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        /* Адаптивность для мобильных экранов */
+        @media (max-width: 768px) {
+            h1 { font-size: 36px; }
+            .subtitle { font-size: 14px; }
+            .cta-buttons { flex-direction: column; width: 100%; gap: 12px; }
+            .btn { justify-content: center; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Центральная часть -->
+    <main>
+        <!-- Бейдж -->
+        <div class="badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            Your Best Choice!
+        </div>
+
+        <!-- Заголовок -->
+        <h1>The best solution among all<br>power, stability</h1>
+
+        <!-- Подзаголовок -->
+        <div class="subtitle">
+            We provide you with an exciting world with exquisite visual aesthetics, intelligent workarounds and advanced modules that open up new facets of the gameplay.
+        </div>
+
+        <!-- Кнопки действия со ссылками -->
+        <div class="cta-buttons">
+            <!-- Первая кнопка: GitHub -->
+            <a href="https://github.com/valdoratorz/velocity-remake/tree/main/src" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                Download (src)
+            </a>
+            
+            <!-- Вторая кнопка: FunPay -->
+            <a href="https://funpay.com/users/13267671/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Buy license (for new )
+            </a>
+        </div>
+    </main>
+
+</body>
+</html>
